@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # ai-crawler-log-parser
 
@@ -19,6 +19,8 @@ coleta. Roda localmente e nenhum dado sai da sua máquina.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -126,6 +128,24 @@ A lista de bots (`ai_bots.json`) é uma cópia sincronizada manualmente do
 repositório [`ai-bots-list`](https://github.com/LucasFerrazSEO/ai-bots-list).
 Se você já usa aquele repositório, pode apontar `--bots-json` para a
 versão dele em vez desta cópia.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Como identificar crawlers de IA no log do servidor](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/) (artigo no lucasferraz.com): o user agent de cada crawler de IA no log, quem segue o robots.txt e como confirmar o IP.
+- [Como saber se as IAs conseguem ler o seu site](https://lucasferrazseo.com/blog/presenca-digital/como-saber-se-as-ias-leem-seu-site/) (artigo do blog da Lucas Ferraz SEO): como conferir robots.txt, log, código de resposta e bloqueio do firewall, da hospedagem ou do CDN.
+- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (artigo no lucasferraz.com): quais crawlers de IA executam JavaScript e como testar no servidor.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (busca e treinamento) com verificador de robots.txt.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): Relatório do GA4 com sessões e conversões vindas de assistentes de IA, pela origem real.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI que pontua a prontidão técnica de um site para a busca com IA (llms.txt, bots de IA no robots.txt, schema de entidade).
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI que transforma uma URL no markdown limpo que um crawler de IA lê sem JavaScript.
+- [anti-citation-directives-check](https://github.com/LucasFerrazSEO/anti-citation-directives-check): CLI que procura no HTML as diretivas nosnippet, max-snippet:0, noarchive e data-nosnippet.
 
 ## Como contribuir
 

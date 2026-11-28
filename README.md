@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # ai-crawler-log-parser
 
@@ -19,6 +19,8 @@ data leaves your machine.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -125,6 +127,24 @@ The bot list (`ai_bots.json`) is a manually synced copy of the
 [`ai-bots-list`](https://github.com/LucasFerrazSEO/ai-bots-list)
 repository. If you already use that repository, you can point
 `--bots-json` at its version instead of this copy.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Como identificar crawlers de IA no log do servidor](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/) (article on lucasferraz.com): the user agent of each AI crawler in the log, which ones follow robots.txt and how to confirm the IP.
+- [Como saber se as IAs conseguem ler o seu site](https://lucasferrazseo.com/blog/presenca-digital/como-saber-se-as-ias-leem-seu-site/) (article on the Lucas Ferraz SEO blog): how to check robots.txt, the server log, the response code and firewall, hosting or CDN blocks.
+- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (article on lucasferraz.com): which AI crawlers execute JavaScript and how to test it on the server.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Versioned list of AI crawlers (search and training) with a robots.txt checker.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): GA4 report of sessions and conversions from AI assistants, by real referrer.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI that scores a site's technical readiness for AI search (llms.txt, AI bots in robots.txt, entity schema).
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI that turns a URL into the clean markdown an AI crawler reads without JavaScript.
+- [anti-citation-directives-check](https://github.com/LucasFerrazSEO/anti-citation-directives-check): CLI that scans HTML for nosnippet, max-snippet:0, noarchive and data-nosnippet.
 
 ## Contributing
 
