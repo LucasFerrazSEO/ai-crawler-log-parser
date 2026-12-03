@@ -14,8 +14,28 @@ máquina.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con código bajo la licencia MIT y datos bajo CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Analizador de logs de servidor para crawlers de IA, en línea de comandos |
+| Para quién es | Profesionales de SEO y propietarios de sitios con acceso al log bruto del servidor |
+| Problema que resuelve | Una auditoría de SEO tradicional mira la SERP y Search Console, no si los bots de IA realmente rastrean el sitio |
+| Qué verifica | Accesos por bot de IA conocido, primer y último acceso, muestra de rutas visitadas, separación entre bots de búsqueda con IA y de entrenamiento, filtros por categoría y ruta |
+| Entrada | Archivo de log combined de Apache o Nginx, o entrada estándar (logs comprimidos con `zcat`) |
+| Salida | Informe en la terminal agrupado por categoría |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, sin conexión, ningún dato sale de tu máquina |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | ChatGPT, Claude, Perplexity |
+| Limitaciones | Solo el formato combined, y prueba la lectura por el bot, no la cita en una respuesta de IA |
+| Licencia | Código MIT, datos de bots en `ai_bots.json` CC BY 4.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | Cite this repository (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Instalación](#instalación)
 - [Uso](#uso)

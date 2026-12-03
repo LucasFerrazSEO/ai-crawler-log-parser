@@ -13,8 +13,28 @@ data leaves your machine.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with code under the MIT license and data under CC BY 4.0. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line AI crawler log parser for server logs |
+| Who it is for | SEO professionals and site owners with access to the raw server log |
+| Problem it solves | A traditional SEO audit looks at the SERP and Search Console, not at whether AI bots actually crawl the site |
+| What it checks | Hits per known AI bot, first and last access, sample of paths visited, split into AI search and training bots, filters by category and path |
+| Input | Apache or Nginx combined log file, or standard input (compressed logs through `zcat`) |
+| Output | Terminal report grouped by category |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, offline, no data leaves your machine |
+| Report language | Brazilian Portuguese |
+| Related surfaces | ChatGPT, Claude, Perplexity |
+| Limitations | Only the combined log format, and it proves reading by the bot, not citation in an AI answer |
+| License | Code MIT, bot data in `ai_bots.json` CC BY 4.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | Cite this repository (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [Installation](#installation)
 - [Usage](#usage)
