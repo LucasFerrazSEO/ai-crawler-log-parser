@@ -11,6 +11,8 @@ e último acesso, e uma amostra dos caminhos visitados. Separa por
 categoria, bots de busca com IA (retrieval) e bots de treinamento e
 coleta. Roda localmente e nenhum dado sai da sua máquina.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com código sob a licença MIT e dados sob CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

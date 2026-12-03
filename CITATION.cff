@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "ai-crawler-log-parser"
+abstract: "AI crawler log analyzer: reads Apache or Nginx access logs and shows hits, first and last visit and paths per AI bot (GPTBot, ClaudeBot, PerplexityBot and more). Runs offline. MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/ai-crawler-log-parser"
+url: "https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/"
+keywords:
+  - ai-bots
+  - ai-crawlers
+  - apache
+  - claudebot
+  - generative-engine-optimization
+  - geo
+  - gptbot
+  - log-analysis
+  - nginx
+  - perplexitybot
+  - seo-tools
+  - server-logs
