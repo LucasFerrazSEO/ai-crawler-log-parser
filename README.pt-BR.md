@@ -13,8 +13,28 @@ coleta. Roda localmente e nenhum dado sai da sua máquina.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com código sob a licença MIT e dados sob CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Leitor de log de servidor para crawlers de IA, em linha de comando |
+| Para quem é | Profissionais de SEO e donos de sites com acesso ao log bruto do servidor |
+| Problema que resolve | Uma auditoria de SEO tradicional olha a SERP e o Search Console, não se os bots de IA de fato rastreiam o site |
+| O que verifica | Hits por bot de IA conhecido, primeiro e último acesso, amostra dos caminhos visitados, separação entre bots de busca com IA e de treinamento, filtros por categoria e caminho |
+| Entrada | Arquivo de log combined do Apache ou do Nginx, ou entrada padrão (log compactado pelo `zcat`) |
+| Saída | Relatório no terminal agrupado por categoria |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, sem internet, nenhum dado sai da sua máquina |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | ChatGPT, Claude, Perplexity |
+| Limitações | Só o formato combined, e prova a leitura pelo bot, não a citação em uma resposta de IA |
+| Licença | Código MIT, dados dos bots no `ai_bots.json` CC BY 4.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | Cite this repository (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [Instalação](#instalação)
 - [Uso](#uso)
