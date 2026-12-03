@@ -12,6 +12,8 @@ resultados por categoría: bots de búsqueda con IA (recuperación) y bots de
 entrenamiento y recolección. Se ejecuta localmente y ningún dato sale de tu
 máquina.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con código bajo la licencia MIT y datos bajo CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)

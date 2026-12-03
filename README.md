@@ -11,6 +11,8 @@ sample of the paths visited. It splits the results by category, AI search
 bots (retrieval) and training and collection bots. It runs locally and no
 data leaves your machine.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with code under the MIT license and data under CC BY 4.0. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)
