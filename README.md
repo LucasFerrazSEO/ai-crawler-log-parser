@@ -11,7 +11,7 @@ sample of the paths visited. It splits the results by category, AI search
 bots (retrieval) and training and collection bots. It runs locally and no
 data leaves your machine.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with code under the MIT license and data under CC BY 4.0. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with code under the MIT license and data under CC BY 4.0. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -29,7 +29,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | ChatGPT, Claude, Perplexity |
 | Limitations | Only the combined log format, and it proves reading by the bot, not citation in an AI answer |
 | License | Code MIT, bot data in `ai_bots.json` CC BY 4.0 |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | Cite this repository (`CITATION.cff`) |
 
 ## Contents
@@ -152,11 +152,9 @@ repository. If you already use that repository, you can point
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [Como identificar crawlers de IA no log do servidor](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/) (article on lucasferraz.com): the user agent of each AI crawler in the log, which ones follow robots.txt and how to confirm the IP.
-- [Como saber se as IAs conseguem ler o seu site](https://lucasferrazseo.com/blog/presenca-digital/como-saber-se-as-ias-leem-seu-site/) (article on the Lucas Ferraz SEO blog): how to check robots.txt, the server log, the response code and firewall, hosting or CDN blocks.
-- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (article on lucasferraz.com): which AI crawlers execute JavaScript and how to test it on the server.
 
 ## Related repositories
 

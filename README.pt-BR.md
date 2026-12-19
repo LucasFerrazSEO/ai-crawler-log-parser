@@ -11,7 +11,7 @@ e último acesso, e uma amostra dos caminhos visitados. Separa por
 categoria, bots de busca com IA (retrieval) e bots de treinamento e
 coleta. Roda localmente e nenhum dado sai da sua máquina.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com código sob a licença MIT e dados sob CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com código sob a licença MIT e dados sob CC BY 4.0. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -29,7 +29,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | ChatGPT, Claude, Perplexity |
 | Limitações | Só o formato combined, e prova a leitura pelo bot, não a citação em uma resposta de IA |
 | Licença | Código MIT, dados dos bots no `ai_bots.json` CC BY 4.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | Cite this repository (`CITATION.cff`) |
 
 ## Sumário
@@ -153,11 +153,9 @@ versão dele em vez desta cópia.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [Como identificar crawlers de IA no log do servidor](https://lucasferraz.com/blog/crawlers-de-ia-no-log-do-servidor/) (artigo no lucasferraz.com): o user agent de cada crawler de IA no log, quem segue o robots.txt e como confirmar o IP.
-- [Como saber se as IAs conseguem ler o seu site](https://lucasferrazseo.com/blog/presenca-digital/como-saber-se-as-ias-leem-seu-site/) (artigo do blog da Lucas Ferraz SEO): como conferir robots.txt, log, código de resposta e bloqueio do firewall, da hospedagem ou do CDN.
-- [JavaScript e crawlers de IA e o HTML que cada robô lê](https://lucasferraz.com/blog/javascript-e-crawlers-de-ia/) (artigo no lucasferraz.com): quais crawlers de IA executam JavaScript e como testar no servidor.
 
 ## Repositórios relacionados
 
