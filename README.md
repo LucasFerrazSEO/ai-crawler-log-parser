@@ -150,6 +150,10 @@ The bot list (`ai_bots.json`) is a manually synced copy of the
 repository. If you already use that repository, you can point
 `--bots-json` at its version instead of this copy.
 
+The user agent is matched without case sensitivity. Google-Extended and
+Applebot-Extended are robots.txt tokens, not crawlers, so they never show
+up in a log and the tool does not look for them.
+
 ## Learn more
 
 This page explains the subject in more depth. It is written in Brazilian Portuguese.

@@ -153,6 +153,10 @@ repositorio
 usas ese repositorio, puedes apuntar `--bots-json` a su versión en lugar de
 esta copia.
 
+La búsqueda del user agent no distingue mayúsculas de minúsculas.
+Google-Extended y Applebot-Extended son tokens de robots.txt, no
+rastreadores: nunca aparecen en un log y la herramienta no los busca.
+
 ## Más información
 
 Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.

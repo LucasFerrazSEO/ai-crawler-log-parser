@@ -55,8 +55,10 @@ def carrega_bots(caminho: str) -> list[dict]:
 
 
 def identifica_bot(user_agent: str, bots: list[dict]) -> dict | None:
+    ua = user_agent.lower()
     for bot in bots:
-        if bot["user_agent"] in user_agent:
+        # Token de robots.txt (Google-Extended, Applebot-Extended) não faz visita.
+        if bot.get("tipo") != "token" and bot["user_agent"].lower() in ua:
             return bot
     return None
 
@@ -66,8 +68,8 @@ def main() -> None:
         description="Classifica hits de log de servidor por bot de IA conhecido."
     )
     ap.add_argument("log", help="arquivo de log (formato combined), ou '-' para entrada padrão")
-    ap.add_argument("--categoria", choices=["busca", "treinamento"], default="",
-                     help="filtra por categoria (padrão: mostra as duas)")
+    ap.add_argument("--categoria", choices=["busca", "treinamento", "outros"], default="",
+                     help="filtra por categoria (padrão: mostra todas)")
     ap.add_argument("--caminho-contem", default="",
                      help="só conta hits cujo caminho contém esta substring (ex.: /blog/)")
     ap.add_argument("--amostra", type=int, default=3, help="quantos caminhos de amostra mostrar por bot (padrão 3)")
@@ -113,7 +115,8 @@ def main() -> None:
         print("Nenhum bot de IA conhecido encontrado no log.")
         return
 
-    for categoria, rotulo in (("busca", "BUSCA COM IA"), ("treinamento", "TREINAMENTO E COLETA")):
+    for categoria, rotulo in (("busca", "BUSCA COM IA"), ("treinamento", "TREINAMENTO E COLETA"),
+                              ("outros", "OUTRA FINALIDADE")):
         do_grupo = [b for b in bots if b["categoria"] == categoria and b["user_agent"] in contagem]
         if not do_grupo:
             continue

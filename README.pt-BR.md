@@ -151,6 +151,10 @@ repositório [`ai-bots-list`](https://github.com/LucasFerrazSEO/ai-bots-list).
 Se você já usa aquele repositório, pode apontar `--bots-json` para a
 versão dele em vez desta cópia.
 
+A busca pelo user agent não diferencia maiúsculas de minúsculas.
+Google-Extended e Applebot-Extended são tokens de robots.txt, não
+rastreadores: nunca aparecem em log, e a ferramenta não procura por eles.
+
 ## Saiba mais
 
 Esta página explica o assunto com mais profundidade.
